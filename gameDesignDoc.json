@@ -1,0 +1,23 @@
+{
+    "characters": [
+        {
+            "arc": "Phil is the creator of the main character. Phil has been studying alchemy, eventually growing to the point where he could create his own homunculi. He creates the protagonist, then offers to bring the protagonist to the alchemist believing that the alchemist would accept him again because he created life. After failing to make it out, Phil goes on a rampage, believing that he wasn't ever worthy of the alchemists love and approval, turning him into the first boss.",
+            "description": "Formally known as the philosopher, Phil is a fail homunculus. He was created by the alchemist to prove that life could be created through alchemical means. Phil was rejected because his emotional stability was erratic. He looks similar to a wooden statue, donned in ragged and dirty clothes. ",
+            "name": "Phil"
+        },
+        {
+            "arc": "Noled was thrown out by the alchemist when he created a superior chimera for the job. Now Noled seeks her own knowledge and offers assistence to the player in learning alchemy",
+            "description": "Noled is a chimera that has bat, human, and monkey parts holding her together. Noled was created for the purpose of being a knowledge homunculous, carrying books and formulas to and fro whenever the alchemist needed her to do so.",
+            "name": "Noled, timid librarian"
+        }
+    ],
+    "description": "This is a topdown dungeon crawler that allows the player to play the game how they see fit. They will continue to work through a dungeon, revealing failed experiments by their father, the alchemist. You will play through the dungeons searching for the exit.",
+    "docName": "The Philosopher",
+    "featureList": [
+        "Topdown 2D",
+        "Dungeon Crawler",
+        "Combining alchemical reagents to form new weapons",
+        "RPG"
+    ],
+    "story": "The Philospher is a game that features two main characters, Phil and his homunculous. Phil wants only to reach his father, the alchemist, and prove that he wasn't garbage as the alchemist has claimed. In his pursuit of proving his worth, Phil creates life in the form of the player. As this life is created, Phil and the player starts the ascent out of the refuse pit and to the alchemists lab. Phil, going crazy after not reaching the lab, turns on his own creation, trying to destroy what he brought into the world. After this confrontation, you can either ascend the refuse pit to encounter the alchemist, ascend with Phil to give him some closure, build the refuse pit up into a thriving civilation of rejected alchemical experiments, or destroy the refuse pit. The story is the players to write."
+}
